@@ -17,7 +17,7 @@ ProCam is a smart camera app for photo and video capture with advanced features.
                 - ## Contact & Support
                 - If you have any questions or issues, please contact us:
                
-                - - **Email**: yskim@example.com
+                - - **Email**: axisreha@naver.com
                   - - **Issues**: [GitHub Issues](https://github.com/skykimys79-create/procam-support/issues)
                    
                     - ## Privacy Policy
